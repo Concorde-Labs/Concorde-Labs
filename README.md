@@ -1,48 +1,104 @@
-# Hi, I'm Concord Ekwonna 👋
+# Hey there, I'm Concord!&#x20;
 
-I'm a **GRC Analyst** based in **Canada**, focused on Governance, Risk, and Compliance within cybersecurity. I enjoy combining security principles, risk management, and compliance frameworks to understand how organizations can protect their information assets, manage risk, and maintain strong security practices.
+A Governance, Risk & Compliance (GRC) Analyst based in Canada, with a background in Political Science and Business Management, a curious mind and a thing for understanding how things work.
 
-I'm continuously expanding my knowledge through hands-on projects, practical exercises, and ongoing learning in GRC and cybersecurity.
+Welcome to my little corner of GitHub!
 
-## 🌱 What I'm Currently Learning
+## &#x20;So, how did I end up in GRC?
 
-I'm currently strengthening my GRC and cybersecurity expertise in areas such as:
+Funny story! They say curiosity killed the cat. Well, mine helped me discover a field I fell in love with.
 
-* Governance, Risk, and Compliance (GRC)
-* Risk identification, assessment, and treatment
-* Information security controls
-* ISO 27001 and ISO 27002
-* Security policies and compliance
-* Networking and cybersecurity fundamentals
-* GRC documentation and practical projects
+My friends don't call me an FBI agent for nothing! I've always been curious, observant and interested in understanding the "why" behind things. I enjoy connecting the dots, asking questions and figuring out what could go wrong and how things could be done better.
 
-## 🛠️ Skills & Tools
+So, discovering Governance, Risk and Compliance felt like finding a professional home for something that already came naturally to me.
 
-My growing GRC toolkit includes:
+Beyond the frameworks, standards and regulations, what I love about GRC is its ability to help organisations protect what matters, make informed decisions and achieve their business objectives responsibly.
 
-* **ISO 27001 / ISO 27002**
-* **Risk Assessment**
-* **Security Controls**
-* **Governance & Compliance**
-* **Information Security**
-* **Cisco Packet Tracer**
-* **Kali Linux**
-* **Networking Fundamentals**
+This little corner of GitHub is where curiosity meets practice. Here, I share my projects, explore business challenges and put my GRC knowledge to work.
 
-## 🎯 My Goals
+Feel free to look around! 
 
-My goal is to continue growing as a **GRC Analyst**, building strong expertise in risk management, information security governance, regulatory compliance, and security controls.
+## &#x20;What keeps me curious?
 
-I'm particularly focused on developing practical experience through projects that demonstrate how GRC principles can be applied to real-world organizational and cybersecurity challenges.
+GRC is quite broad, but these are some of the areas that particularly interest me:
 
-## 💡 Fun Fact About Me
+- Enterprise and Operational Risk Management
+- Information Security Governance
+- Risk and Control Assessments
+- Regulatory Compliance and Audit Readiness
+- Data Privacy and Protection
+- Third-Party Risk Management
+- Information Security Policy Development
 
-I'm naturally curious and genuinely enjoy **expanding my knowledge and working on projects**. For me, learning is even better when I can turn what I've learned into something practical.
+## &#x20;What's in my GRC toolkit?
 
-## 📫 How to Reach Me
+Because curiosity alone won't get the job done!
 
-I'm always happy to connect with professionals and fellow learners in **GRC, cybersecurity, risk management, and compliance**.
+**Frameworks, Standards & Governance Models**
 
-* **Email:** [concordekwonna@gmail.com](mailto:concordekwonna@gmail.com)
+- ISO/IEC 27001:2022
+- ISO 31000
+- NIST CSF 2.0
+- SOC 2 Trust Services Criteria
+- PCI DSS
+- COSO ERM
+- Three Lines Model&#x20;
 
-Thanks for stopping by! 😊
+**Regulations**
+
+- GDPR
+- HIPAA
+
+**Practical GRC Skills**
+
+- Qualitative and Quantitative Risk Assessments
+- Risk Register Development
+- Inherent and Residual Risk Assessments
+- Risk Appetite and Tolerance Analysis
+- Key Risk Indicators (KRIs)
+- Control Mapping and Gap Analysis
+- Risk Treatment and Remediation Planning
+- Compliance Assessments and Evidence Review
+- Policy Development and Documentation
+- Management Reporting
+
+**Technical Tools**
+
+- Microsoft Excel, Word & PowerPoint
+- ServiceNow (Foundational)
+- Cisco Packet Tracer (Foundational)
+- Kali Linux (Foundational)
+- VirtualBox
+
+## Enough talking, let's see some work!
+
+Knowing the theory is one thing. Putting it into practice is another, and that's the part I particularly enjoy.
+
+Here are some of the projects I've worked on:
+
+| Project                                 | What I explored                                               |
+| --------------------------------------- | ------------------------------------------------------------- |
+| FundPadi Enterprise Risk Assessment     | Enterprise risks, financial exposure, KRIs and risk treatment |
+| PayGo GDPR & SOC 2 Assessment           | Data privacy, compliance and security assurance               |
+| PayFast NIST CSF 2.0 Assessment         | Cybersecurity maturity and control gaps                       |
+| Solutech Data Retention Policy          | Data governance and information retention                     |
+| HIPAA Security Rule Assessment          | Healthcare information security and compliance                |
+| Departmental Network Segmentation & ACL | Network security and access control                           |
+
+Each project represents an opportunity to ask questions, challenge assumptions, connect the dots and develop practical, risk-based recommendations.
+
+## A little something about how I work
+
+I'm a big believer in ownership. If something is worth doing, it's worth doing well.
+
+I value evidence over assumptions, meaningful results over ticking boxes, and continuous improvement over simply accepting things as they are.
+
+And yes, I will probably ask a few more questions than expected. Remember the FBI agent thing?&#x20;
+
+## &#x20;Let's connect!
+
+Whether it's a conversation about GRC, an opportunity to collaborate or simply an exchange of ideas, I'd love to hear from you.
+
+📧 [concordekwonna@gmail.com](mailto\:concordekwonna@gmail.com)
+
+Thanks for stopping by. Happy exploring!&#x20;
