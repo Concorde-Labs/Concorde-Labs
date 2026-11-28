@@ -16,7 +16,7 @@ Beyond the frameworks, standards and regulations, what I love about GRC is its a
 
 This little corner of GitHub is where curiosity meets practice. Here, I share my projects, explore business challenges and put my GRC knowledge to work.
 
-Feel free to look around! 
+Feel free to look around!
 
 ## &#x20;What keeps me curious?
 
